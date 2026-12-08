@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Uma operação inteira, em um lugar só.">
+  <title>Binho — Uma operação inteira, em um lugar só</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <style>
+    /* Título acima da descrição nos cards */
+    .step {
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      gap: 10px;
+    }
+
+    .step h3,
+    .step p {
+      position: static;
+      margin: 0;
+    }
+
+    .step h3 {
+      line-height: 1.1;
+    }
+
+    .step p {
+      line-height: 1.4;
+    }
+
+    /* Botão Conheça o Binho.ai */
+    .platform-copy a.btn.dark {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 18px 36px;
+      min-height: 60px;
+      min-width: 230px;
+      border-radius: 999px;
+      font-size: 18px;
+      font-weight: 600;
+      text-align: center;
+      box-sizing: border-box;
+    }
+
+    /* Título "Um cadastro só" */
+    .copy h3 {
+      font-size: clamp(2rem, 3.5vw, 3rem);
+      line-height: 1.15;
+      margin-bottom: 24px;
+    }
+
+    .copy h3 strong {
+      font-weight: 700;
+    }
+
+    /* Imagem do card/tabela */
+    .tabela {
+      width: 100%;
+      max-width: 520px;
+      min-width: 0;
+      margin: 28px 0;
+      overflow: hidden;
+    }
+
+    .tabela img {
+      display: block;
+      width: 100%;
+      max-width: 100%;
+      height: auto;
+      object-fit: contain;
+    }
+
+    @media (max-width: 768px) {
+      .platform-copy a.btn.dark {
+        padding: 16px 28px;
+        min-width: 0;
+        min-height: 56px;
+        font-size: 16px;
+      }
+
+      .copy h3 {
+        font-size: clamp(1.8rem, 7vw, 2.5rem);
+      }
+
+      .tabela {
+        max-width: 100%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+
+    <!-- PRIMEIRA SEÇÃO -->
+    <section class="hero blue-section" id="inicio">
+      <header class="site-header">
+        <a class="logo" href="#inicio" aria-label="Página inicial Binho">
+          <img src="./logo/README.svg" alt="Logo Binho">
+        </a>
+
+        <nav>
+          <a href="#visao">Módulos</a>
+          <a href="#comofunciona">Como funciona</a>
+          <a href="#seguranca">Segurança</a>
+          <a href="#contato">Começar</a>
+        </nav>
+      </header>
+
+      <div class="hero-copy">
+        <p class="eyebrow">Enxergar ・ Criar ・ Ativar ・ Operar</p>
+
+        <h1>
+          Uma operação<br>
+          inteira, num <strong>lugar só</strong>
+        </h1>
+
+        <p class="intro">
+          A plataforma que a Evolua usa para vender, comunicar, atender e medir — e que os parceiros do
+          ecossistema operam também, cada um no seu espaço. Um login, uma base de clientes, um menu.
+        </p>
+
+        <div class="actions">
+          <a class="btn dark" href="#plataforma">Conversar sobre escopo</a>
+          <a class="btn outline" href="#visao">Ver os módulos</a>
+        </div>
+      </div>
+
+      <div class="hero-art">
+        <img src="./img/quadrosjonas.png" alt="Imagem da plataforma">
+      </div>
+
+      <span class="bubble b1"></span>
+      <span class="bubble b2"></span>
+      <span class="bubble b3"></span>
+    </section>
+
+    <!-- FAIXA ANIMADA -->
+    <div class="ticker" aria-label="Etapas da operação">
+      <div class="ticker-track">
+        <div class="ticker-group">
+          <span>Enxergar</span>
+          <b>Criar</b>
+          <span>Ativar</span>
+          <b>Operar</b>
+        </div>
+        <div class="ticker-group" aria-hidden="true">
+          <span>Enxergar</span>
+          <b>Criar</b>
+          <span>Ativar</span>
+          <b>Operar</b>
+        </div>
+        <div class="ticker-group" aria-hidden="true">
+          <span>Enxergar</span>
+          <b>Criar</b>
+          <span>Ativar</span>
+          <b>Operar</b>
+        </div>
+        <div class="ticker-group" aria-hidden="true">
+          <span>Enxergar</span>
+          <b>Criar</b>
+          <span>Ativar</span>
+          <b>Operar</b>
+        </div>
+      </div>
+    </div>
+
+    <!-- SEGUNDA SEÇÃO -->
+    <section class="client-section" id="visao">
+      <div class="section-grid">
+
+        <div class="copy">
+          <p class="eyebrow yellow-text">
+            Sua operação em um só lugar
+          </p>
+
+          <h2>
+            O mesmo cliente,<br>
+            cadastrado em<br>
+            <strong class="blue-text">cinco lugares</strong>
+          </h2>
+
+          <p>
+            Uma plataforma para disparar, outra para o relatório, uma planilha para o financeiro, um grupo
+            de WhatsApp para o atendimento. Cada ferramenta guarda um pedaço da pessoa, e alguém no meio
+            junta tudo na mão.
+          </p>
+
+          <div class="tabela">
+            <img src="./img/tabela.png" alt="Tabela da plataforma">
+          </div>
+
+          <h3>
+            Um cadastro só.<br>
+            <strong>E quatro jeitos<br>de trabalhar em cima dele.</strong>
+          </h3>
+
+          <p>
+            No Binho, enxergar, criar, ativar e operar são portas diferentes para a mesma base. O que o
+            Reporta enxerga vira conteúdo no Cria e disparo no Dispara, tudo rodando sobre a operação do
+            iAdm — e ninguém exporta arquivo no caminho.
+          </p>
+        </div>
+
+        <div class="mulher">
+
+          <img src="./img/mulherdnv.svg" alt="Pessoa segurando um computador">
+        </div>
+      </div>
+
+      <div class="workflow">
+        <article class="step active">
+          <h3>Enxergar</h3>
+          <p>
+            Reporta AI<br>
+            Ver a campanha acontecer e entender o resultado enquanto ele ainda dá para mudar.
+            Metas diárias, hora a hora, comparativo entre edições e relatório no WhatsApp.
+          </p>
+        </article>
+
+        <article class="step">
+          <h3>Criar</h3>
+          <p>
+            Cria AI • iD Studio<br>
+            Produzir o conteúdo e montar as jornadas uma vez, adaptando para todos os canais.
+            A identidade da marca viva, com o motion pronto para exportar.
+          </p>
+        </article>
+
+        <article class="step">
+          <h3>Ativar</h3>
+          <p>
+            Dispara AI • Atende AI<br>
+            Executar a régua na hora certa, para o público certo, e atender quem responde com o histórico
+            do cliente aberto do lado.
+          </p>
+        </article>
+
+        <article class="step">
+          <h3>Operar</h3>
+          <p>
+            Adm • On • Pulso<br>
+            Rodar a empresa e os produtos por dentro: gente, grana, processos, sorteios e campanhas
+            no ar — com a saúde de tudo acompanhada o tempo todo.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- TERCEIRA SEÇÃO -->
+    <section class="platform blue-section" id="plataforma">
+      <div class="platform-copy">
+        <div class="logo-space small" aria-label="Espaço reservado para o logotipo"></div>
+
+        <h2>
+          Deixa que o<br>
+          <strong>Binho</strong> busca.
+        </h2>
+
+        <p>
+          Você pergunta em linguagem natural, dentro do módulo. O Binho lê só o que você tem acesso,
+          cruza as fontes e traz a resposta com a base de onde ela veio — como nesta conversa, feita no
+          Reporta Aí.
+        </p>
+
+        <p>
+          Como está a venda desta campanha em relação à meta, e qual canal está puxando mais resultado?
+        </p>
+
+        <a class="btn dark" href="https://binhoai.lovable.app/" target="_blank" rel="noopener noreferrer">
+          Conheça o Binho.ai
+        </a>
+      </div>
+
+      <img class="platform-shot" src="./img/Interface Binho.ai.png" alt="Tela de exemplo da plataforma">
+
+      <span class="bubble p1"></span>
+      <span class="bubble p2"></span>
+    </section>
+
+    <!-- QUARTA SEÇÃO -->
+    <section class="campaign" id="comofunciona">
+      <div class="campaign-inner">
+        <p class="eyebrow">Como funciona no dia a dia</p>
+
+        <h2>
+          Uma campanha<br>
+          percorre a<br>
+          <strong>plataforma sozinha</strong>
+        </h2>
+
+        <p>
+          Da peça que nasce no calendário ao relatório da diretoria, a informação passa de módulo em módulo
+          por integração. E o que o painel mostra no fim volta como pauta do conteúdo seguinte.
+        </p>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <i>01</i>
+            <strong>O conteúdo<br>nasce</strong>
+            <small>
+              A peça sai do calendário editorial já adaptada para cada canal.
+            </small>
+          </div>
+
+          <div class="timeline-item">
+            <i>02</i>
+            <strong>A campanha<br>vai ao ar</strong>
+            <small>
+              O público é recortado por comportamento e recebe WhatsApp ou e-mail.
+            </small>
+          </div>
+
+          <div class="timeline-item">
+            <i>03</i>
+            <strong>A venda<br>entra</strong>
+            <small>
+              A pessoa compra no site ou no app e a compra vira registro na base.
+            </small>
+          </div>
+
+          <div class="timeline-item">
+            <i>04</i>
+            <strong>O cliente é<br>reconhecido</strong>
+            <small>
+              Aquela compra entra no histórico da pessoa que já está na base.
+            </small>
+          </div>
+
+          <div class="timeline-item">
+            <i>05</i>
+            <strong>A resposta é<br>atendida</strong>
+            <small>
+              Quem responde cai na fila do atendimento com o histórico aberto.
+            </small>
+          </div>
+
+          <div class="timeline-item">
+            <i>06</i>
+            <strong>Tudo volta pro<br>painel</strong>
+            <small>
+              Venda, custo de mídia e retorno fecham no mesmo relatório.
+            </small>
+          </div>
+        </div>
+      </div>
+
+      <span class="bubble c1"></span>
+      <span class="bubble c2"></span>
+    </section>
+
+    <!-- QUINTA SEÇÃO -->
+    <section class="data-section" id="seguranca">
+      <span class="outline-circle"></span>
+      <span class="yellow-orb"></span>
+
+      <div class="data-inner">
+        <p class="eyebrow blue-text">Confiança</p>
+
+        <h2>
+          <strong class="blue-text">Dado de cliente</strong><br>
+          tratado como dado<br>
+          de cliente
+        </h2>
+
+        <p>
+          A plataforma opera produto regulado, com Caixa e capitalizadoras do outro lado. Isso aparece na
+          regra de acesso, no tratamento do dado pessoal e no que sobe para produção.
+        </p>
+
+        <div class="data-cards">
+          <article>
+            <i>01</i>
+            <h3>LGPD na estrutura</h3>
+            <p>
+              CPF cifrado no banco, acesso a dado sensível registrado em auditoria e pedido de
+              descadastro respeitado em todos os módulos.
+            </p>
+          </article>
+
+          <article>
+            <i>02</i>
+            <h3>Cada um vê o que é seu</h3>
+            <p>
+              Permissão por empresa e por papel, aplicada no servidor. O que está liberado aparece;
+              o resto fica fora da tela.
+            </p>
+          </article>
+
+          <article>
+            <i>03</i>
+            <h3>Homologação antes de tudo</h3>
+            <p>
+              Existe um ambiente separado. Produção recebe versão liberada de forma deliberada,
+              com o time acompanhando.
+            </p>
+          </article>
+
+          <article>
+            <i>04</i>
+            <h3>Isolamento de falha</h3>
+            <p>
+              Cada frente roda com banco próprio. Se uma apresenta problema, as outras seguem
+              operando normalmente.
+            </p>
+          </article>
+
+          <article>
+            <i>05</i>
+            <h3>Monitorado o tempo todo</h3>
+            <p>
+              O Pulso acompanha a saúde de cada serviço e alerta a gente quando algo sai do normal.
+            </p>
+          </article>
+
+          <article>
+            <i>06</i>
+            <h3>Proteção na porta de entrada</h3>
+            <p>
+              Todo o tráfego passa por camada de proteção contra abuso e ataque antes de chegar
+              na aplicação.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEXTA SEÇÃO -->
+    <section class="closing blue-section" id="contato">
+      <div class="closing-copy">
+        <img src="./logo/Logo evolua.png" alt="logo-evolua">
+
+        <div class="logo-space small" aria-label="Espaço reservado para o logotipo"></div>
+
+        <h2>
+          ENGAJAMENTO<br>
+          DIGITAL,<br>
+          DO LADO DO<br>
+          CLIENTE
+        </h2>
+
+        <p>
+          A Evolua é uma martech brasileira que une marketing, tecnologia e web em produtos que mobilizam
+          milhões de pessoas — e milhões em doações para instituições filantrópicas. O Binho é a plataforma
+          que faz tudo isso rodar.
+        </p>
+
+        <div class="stats">
+          <div>
+            <strong>14+</strong>
+            <span>anos de mercado</span>
+          </div>
+
+          <div>
+            <strong>20+</strong>
+            <span>empresas e produtos com gestão de marketing 360º</span>
+          </div>
+
+          <div>
+            <strong>500 mil+</strong>
+            <span>pessoas por mês usando soluções Evolua</span>
+          </div>
+
+          <div>
+            <strong>R$ 14 mi+</strong>
+            <span>por mês mobilizados em doações</span>
+          </div>
+        </div>
+
+        <a class="btn light" href="https://evoluaempresa.lovable.app/">
+          Conheça mais sobre a Evolua
+        </a>
+      </div>
+      <div class="nico">
+        <img src="./img/nicoebinho.png" alt="Ilustração de pessoa abraçando um cachorro">
+      </div>
+    </section>
+  </main>
+
+
+   <!-- RODAPÉ -->
+
+  
+<footer class="footer">
+  <div class="footer-content">
+    <div class="footer-right">
+      <div class="footer-links">
+        <a href="https://binho.com.br" target="_blank">binho.com.br</a>
+        <span>·</span>
+        <a href="https://evoluaempresa.lovable.app/" target="_blank">evolua.com.br</a>
+      </div>
+
+      <div class="footer-social">
+        <!-- Facebook -->
+
+        <!-- Instagram -->
+        <a href="https://www.instagram.com/eubinho.oficial?lqvp=MWM1dGYxbmNkaG8ydw==" class="social-icon">
+          <img src="icon/instaicon.svg" alt="Instagram">
+        </a>
+
+        <!-- LinkedIn -->
+        <a href="https://www.linkedin.com/company/somos-binho/" class="social-icon">
+          <img src="icon/linkicon.svg" alt="LinkedIn">
+        </a>
+
+        <!-- TikTok -->
+        <a href="#" class="social-icon">
+          <img src="icon/tikicon.svg" alt="TikTok">
+        </a>
+
+        <!-- WhatsApp -->
+        <a href="#" class="social-icon">
+          <img src="icon/whatsicon.svg" alt="WhatsApp">
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const elementos = document.querySelectorAll(
+        '.hero-copy, .hero-art, .copy, .person-wrap, .step, .platform-copy, .platform-shot, .timeline-item, .data-cards article, .closing-copy, .closing img'
+      );
+
+      if ('IntersectionObserver' in window) {
+        elementos.forEach(el => el.classList.add('reveal'));
+
+        const observer = new IntersectionObserver((entradas) => {
+          entradas.forEach(entrada => {
+            if (entrada.isIntersecting) {
+              entrada.target.classList.add('visible');
+              observer.unobserve(entrada.target);
+            }
+          });
+        }, { threshold: 0.15 });
+
+        elementos.forEach(el => observer.observe(el));
+      } else {
+        elementos.forEach(el => el.classList.add('visible'));
+      }
+
+      const etapas = document.querySelectorAll('.step');
+
+      etapas.forEach(etapa => {
+        etapa.addEventListener('click', () => {
+          etapas.forEach(item => item.classList.remove('active'));
+          etapa.classList.add('active');
+        });
+      });
+
+      document.querySelectorAll('.data-cards article').forEach(card => {
+        card.addEventListener('mouseenter', () => {
+          card.style.transform = 'translateY(-8px)';
+        });
+
+        card.addEventListener('mouseleave', () => {
+          card.style.transform = 'translateY(0)';
+        });
+      });
+
+      document.querySelectorAll('.site-header nav a').forEach(link => {
+        link.addEventListener('click', evento => {
+          const href = link.getAttribute('href');
+
+          if (!href || !href.startsWith('#')) return;
+
+          const destino = document.querySelector(href);
+
+          if (destino) {
+            evento.preventDefault();
+            destino.scrollIntoView({ behavior: 'smooth' });
+          }
+        });
+      });
+
+      const titulo = document.querySelector('.hero h1');
+
+      if (titulo) {
+        titulo.style.opacity = '0';
+
+        requestAnimationFrame(() => {
+          titulo.style.transition = 'opacity 1s ease';
+          titulo.style.opacity = '1';
+        });
+      }
+
+      console.log('Site Binho carregado com sucesso!');
+    });
+  </script>
+</body>
+
+</html>
